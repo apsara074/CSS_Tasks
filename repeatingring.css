@@ -1,0 +1,15 @@
+/* #container{
+    width: 100%;
+    height: 100vh;
+    background-image: linear-gradient(45deg,transparent 0% 2%,rgba(0,0,0,0.3) 2% 10%,transparent 10% 18%,rgba(0,0,0,0.3) 18% 27%,transparent 27% 35%,rgba(0,0,0,0.3)35% 45%,transparent 45% 52%,rgba(0,0,0,0.3)52% 60%,transparent 60% 72%,rgba(0,0,0,0.3)72% 80%,transparent 80% 95%,rgba(0,0,0,0.3)95% 100%),url(../../asset/img/mountain.png);
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+} */
+#container{
+    width: 100%;
+    height: 100vh;
+    background-image: radial-gradient(circle at center center,transparent 0% 2%,rgba(0,0,0,0.3) 2% 10%,transparent 10% 18%,rgba(0,0,0,0.3) 18% 27%,transparent 27% 35%,rgba(0,0,0,0.3)35% 45%,transparent 45% 52%,rgba(0,0,0,0.3)52% 60%,transparent 60% 72%,rgba(0,0,0,0.3)72% 80%,transparent 80% 95%,rgba(0,0,0,0.3)95% 100%),url(../../asset/img/mountain.png);
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+   
+}

@@ -1,0 +1,42 @@
+#container1{
+    width: 200px;
+    height: 200px;
+    background-color: pink;
+    border-radius: 20px 500px 0px 500px;
+    float: left;
+}
+#container2{
+    width: 200px;
+    height: 200px;
+    background-color: pink;
+    border-radius: 500px 20px 500px 0px;
+    float: left;
+}
+#container3{
+    width: 300px;
+    height: 300px;
+    background-color: red;
+    border-radius: 250px 0px 0px 250px;
+    float: left;
+}
+#container4{
+    width: 300px;
+    height: 300px;
+    background-color:blue;
+    border-radius: 0px 250px 250px 0px;
+    float: left;
+}
+#moon{
+    width: 300px;
+    height: 300px;
+    background-color:yellow;
+    border-radius: 100%;
+    
+}
+#mission{
+    width: 80%;
+    height: 80%;
+    background-color:white;
+    border-radius: 100%;
+    float: right;
+}

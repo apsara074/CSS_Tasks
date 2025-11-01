@@ -1,0 +1,25 @@
+h2{
+    text-align: center;
+    letter-spacing: 10px;
+    font-size: 100px;
+    background-image: url(../../asset/img/flowersbutterfly.jpg);
+    background-size: 70%;
+   background-position: center;
+   /* background-image: linear-gradient(45deg,hotpink,skyblue,purple); */
+   color: transparent;
+   -webkit-background-clip: text;
+}
+h1{
+     text-align: center;
+    letter-spacing: 10px;
+    font-size: 100px;
+    background-image: url(../../asset/img/flowersGarden.jpg);
+    background-size: 470%;
+   background-position: center;
+   /* background-image: linear-gradient(45deg,lawngreen,skyblue,purple); */
+   color: transparent;
+   -webkit-background-clip: text;
+}
+body{
+    background-color:whitesmoke ;
+}

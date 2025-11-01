@@ -1,0 +1,21 @@
+ .col_blue{
+    color: slateblue;
+}
+.col_red{
+    color: red;
+}
+.col_green{
+    color: green;
+}
+.col_orange{
+    color: orange;
+}
+body {
+            display: flex;
+            align-items: center;
+            height: 100%;
+        }
+ span {
+            font-size: 100px;
+        }
+        
